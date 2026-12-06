@@ -1,6 +1,4 @@
-# Voronoi Analysis
-
-Official code repository for **[Paper Title]**.
+# Official code repository for **[Paper Title]**.
 
 ## Repository Structure
 
