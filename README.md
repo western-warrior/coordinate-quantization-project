@@ -22,8 +22,8 @@ parent folder/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com<your-username>/voronoi.git
-cd voronoi
+git clone https://github.com/western-warrior/coordinate-quantization-project.git
+cd coordinate-quantization-project
 ```
 
 ### 2. Install Dependencies
@@ -36,11 +36,11 @@ pip install -r requirements.txt
 Run the included setup script to automatically download and organize the **MPI Sintel** training passes and **Intel IoT DevKit** sample videos into the expected directory structure:
 
 ```bash
-chmod +x download_data.sh
-./download_data.sh
+chmod +x setup.sh
+./setup.sh
 ```
 
-> **Note:** The script downloads roughly **1.8 GB** of compressed archives and extracts them into `Sintel/` and `videos/`. Ensure you have at least **5 GB** of free disk space before running.
+> **Note:** The script downloads roughly **2 GB** of compressed archives and extracts them into `Sintel/` and `videos/`. Ensure you have at least **5 GB** of free disk space before running.
 
 ## Usage
 
