@@ -1,4 +1,4 @@
-# Official code repository for **[Paper Title]**.
+# Official code repository for _The Effects of Coordinate Quantization on Ordinal Depth Estimation: A Comparative Study of Geometric and Learning-Based Methods_
 
 ## Repository Structure
 
