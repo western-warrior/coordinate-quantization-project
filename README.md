@@ -5,7 +5,7 @@
 ```text
 parent folder/
 ├── main.py              # Main entry point for Voronoi analysis
-├── download_data.sh     # Script to download MPI Sintel and sample video datasets
+├── setup.sh             # Script to download MPI Sintel and sample video datasets
 ├── Sintel/              # MPI Sintel dataset (populated by download_data.sh)
 │   └── training/
 │       ├── albedo/
@@ -26,13 +26,7 @@ git clone https://github.com/western-warrior/coordinate-quantization-project.git
 cd coordinate-quantization-project
 ```
 
-### 2. Install Dependencies
-```bash
-pip install -r requirements.txt
-```
-*(Update or remove this step if you use a different environment manager such as Conda or Poetry.)*
-
-### 3. Download Datasets
+### 2. Download Datasets
 Run the included setup script to automatically download and organize the **MPI Sintel** training passes and **Intel IoT DevKit** sample videos into the expected directory structure:
 
 ```bash
